@@ -1,7 +1,7 @@
 'use strict';
 
 // ==========================================
-// عدّل بيانات موقعك هنا مباشرة (أي حقل فارغ '' يُخفى تلقائياً)
+// بيانات موقعك الكاملة (أي حقل فارغ '' يُخفى تلقائياً)
 // ==========================================
 const PROFILE = {
   nameEn: 'MAHER SADAA',
@@ -9,61 +9,64 @@ const PROFILE = {
   tagline: 'أمن سيبراني • دعم تقني وصيانة • تطوير تطبيقات ومواقع',
   location: 'دمشق، سوريا',
   photo: 'maher.jpg',
-  phone: '', // ضع رقمك بالصيغة الدولية مثل: +9639xxxxxxxx
+  phone: '+963948572041',
   email: 'mahersadaa1234@gmail.com',
   socials: {
-    instagram: '',
-    facebook: '',
+    instagram: 'https://www.instagram.com/maher_mohammad_jehad?bqrl=c282bGp2dmE2YXAy',
+    facebook: 'https://www.facebook.com/share/1FNi5P8Sav/',
     github: 'https://github.com/mahersadaa1234-jpg',
-    linkedin: '',
-    telegram: '',
-    x: ''
+    linkedin: 'https://www.linkedin.com/in/maher-sadaa-b39238382?utm_source=share_via&utm_content=profile&utm_medium=member_android',
+    telegram: 'https://t.me/+963948572041',
+    x: 'https://x.com/MAHER_SADAA'
   },
   about: {
-    bio: 'شغوف بالأمن السيبراني والصيانة البرمجية والمادية لأجهزة الحاسوب والهواتف الذكية. أعمل في الدعم التقني وتشخيص الأعطال، وأطوّر مهاراتي بشكل مستمر في البرمجة وأدوات الاستخبارات مفتوحة المصدر (OSINT).',
+    bio: 'ماهر محمد جهاد سعدة (18 عاماً)، فني دعم تقني وصيانة حواسيب وهواتف ذكية، وشغوف بمجال الأمن السيبراني وإدارة أنظمة Windows و Linux، وتطوير وتصميم التطبيقات والمواقع الإلكترونية وتوظيف أدوات الذكاء الاصطناعي.',
     education: [
       {
-        title: 'الثانوية المهنية — اختصاص تقنيات حاسوب',
-        note: 'تخرّج 2026'
+        title: 'خريج الثانوية المهنية',
+        note: 'اختصاص تقنيات حاسوب'
       },
       {
-        title: 'University of the People (UoPeople)',
-        note: 'المسار التأسيسي في علوم الحاسوب (2026)'
+        title: 'طالب تقانة الحاسوب',
+        note: 'الجامعة الافتراضية السورية (SVU)'
       },
       {
-        title: 'دورات تدريبية متخصصة',
-        note: 'صيانة حواسب وهواتف (سوفت وير وهارد وير) • مبادئ C++'
+        title: 'طالب هندسة تقانة البيئة',
+        note: 'جامعة حلب – الحالة: متوقف'
       }
     ],
     skills: [
-      'الأمن السيبراني و OSINT',
-      'صيانة الحواسيب (سوفت وير / هارد وير)',
-      'صيانة الهواتف الذكية',
-      'الدعم التقني وتشخيص الأعطال',
-      'Linux & Windows',
-      'الشبكات و DNS',
-      'Python / C# / SQL (مستوى متوسط)',
-      'Git & GitHub'
+      'التعامل مع الـ AI',
+      'تطوير',
+      'الأمن السيبراني',
+      'صيانة الهواتف',
+      'صيانة الحواسب',
+      'التطبيقات والمواقع',
+      'Kali Linux / Ubuntu',
+      'Windows Server',
+      'Python',
+      'SQL',
+      'Nmap & Wireshark'
     ]
   },
   projects: [
     {
-      title: 'mcsOSINT',
-      description: 'تطبيق سطح مكتب بلغة Python مخصّص لجمع وتحليل المعلومات من المصادر المفتوحة (OSINT) وربط الكيانات وإنشاء التقارير.',
+      title: 'تطوير وتصميم التطبيقات والمواقع الإلكترونية',
+      description: '',
       link: ''
     },
     {
-      title: 'الدعم التقني وصيانة الأجهزة',
-      description: 'تشخيص وإصلاح أعطال الحواسيب والهواتف الذكية (برمجياً ومادياً) وتنفيذ حلول الصيانة والإلكترونيات.',
+      title: 'فني دعم تقني وصيانة',
+      description: 'عمل مستقل – هارد وير وسوفت وير',
       link: ''
     },
     {
-      title: 'موقعي الشخصي (MAHER SADAA)',
-      description: 'صفحة تعريفية شخصية متجاوبة لعرض النبذة والمشاريع والسيرة الذاتية ووسائل التواصل.',
-      link: 'https://mahersadaa1234-jpg.github.io'
+      title: 'تطوير أدوات وقواعد بيانات',
+      description: 'SQL, Python, Excel',
+      link: ''
     }
   ],
-  cvUrl: '' // بعد رفع ملف PDF بنفس المجلد اكتب اسمه هنا مثل: Maher-Sadaa-CV.pdf
+  cvUrl: ''
 };
 
 // لا يُستخدم innerHTML إطلاقاً: كل النصوص تُضاف عبر textContent
